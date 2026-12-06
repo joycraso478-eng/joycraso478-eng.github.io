@@ -2,7 +2,7 @@
 
 **Bachelor of Science in Information Technology | 2nd Year (BSIT 2-B)**
 
-📧 [your-email@gmail.com](mailto:your-email@gmail.com)
+📧 [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
 
 ---
 
@@ -42,4 +42,4 @@ A user interface design for JoyLee Shop, a shop management system. It includes a
 
 ## Contact
 
-📧 **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
+📧 **Email:** [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
