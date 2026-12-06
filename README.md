@@ -2,7 +2,7 @@
 
 **Bachelor of Science in Information Technology | 2nd Year (BSIT 2-B)**
 
-📧 [your-email@gmail.com](mailto:your-email@gmail.com)
+📧 [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
 
 ---
 
@@ -42,4 +42,4 @@ A front page design for JoyLee Shop, an online store with the tagline "Your ever
 
 ## Contact
 
-📧 **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
+📧 **Email:** [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
