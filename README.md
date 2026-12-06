@@ -21,7 +21,7 @@ I am a second-year BSIT student with an interest in UI design. This portfolio pr
 
 A user interface design for JoyLee Shop, a shop management system. It includes a registration screen and an admin dashboard that shows the number of products, orders, and customers, along with a monthly sales overview chart.
 
-**[View Interactive Prototype](https://www.figma.com/your-prototype-link)**
+**[View Interactive Prototype](https://www.figma.com/proto/hKagLNMRo2L81On0Qh1lwM?node-id=0-1&t=msSWBftlnq7k3UbJ-6)**
 
 #### Register
 
