@@ -16,18 +16,20 @@ I am a second-year BSIT student with an interest in UI design. This portfolio pr
 
 ## Design Work
 
-### [Figma Project Name]
-*Figma | [Year and Semester]*
+### JoyLee Shop UI Design
+*Figma | BSIT 2-B*
 
-[One or two sentences: what the app or system is for, and who would use it.]
+A user interface design for JoyLee Shop, a shop management system. It includes a registration screen and an admin dashboard that shows the number of products, orders, and customers, along with a monthly sales overview chart.
 
 **[View Interactive Prototype](https://www.figma.com/your-prototype-link)**
 
-#### Screens
+#### Register
 
-| Screen 1 | Screen 2 | Screen 3 |
-|:---:|:---:|:---:|
-| <img src="figma-screen-1.png" alt="Screen 1" width="260"> | <img src="figma-screen-2.png" alt="Screen 2" width="260"> | <img src="figma-screen-3.png" alt="Screen 3" width="260"> |
+<img src="joylee-register.png" alt="JoyLee Shop Register screen" width="300">
+
+#### Admin Dashboard
+
+<img src="joylee-dashboard.png" alt="JoyLee Shop Admin Dashboard" width="700">
 
 ### [Canva Project Name] Front Page
 *Canva | [Year and Semester]*
