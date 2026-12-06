@@ -2,7 +2,7 @@
 
 **Bachelor of Science in Information Technology | 2nd Year (BSIT 2-B)**
 
-📧 [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
+📧 [your-email@gmail.com](mailto:your-email@gmail.com)
 
 ---
 
@@ -31,15 +31,15 @@ A user interface design for JoyLee Shop, a shop management system. It includes a
 
 <img src="joylee-dashboard.png" alt="JoyLee Shop Admin Dashboard" width="700">
 
-### [Canva Project Name] Front Page
-*Canva | [Year and Semester]*
+### JoyLee Shop Front Page
+*Canva | BSIT 2-B*
 
-[One or two sentences: what the front page presents and what it highlights.]
+A front page design for JoyLee Shop, an online store with the tagline "Your everyday essential, Just a click away!" It features a search bar and cart, featured products with prices, reasons to shop with the store (fast delivery, meet-up available, secure packaging), accepted payment methods (GCash, Maya, and COD), and a four-step guide on how to order.
 
-<img src="canva-front-page.png" alt="Canva front page" width="700">
+<img src="canva-front-page.jpg" alt="JoyLee Shop front page" width="700">
 
 ---
 
 ## Contact
 
-📧 **Email:** [joycraso478@gmail.com](mailto:joycraso478@gmail.com)
+📧 **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
